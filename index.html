@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       META & SEO
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+
+  <title>Aishtop Salon & Spa — Premium Hair, Beauty & Spa Experience</title>
+  <meta name="description" content="Lagos's premier unisex salon and spa. Expert haircuts, braiding, wig installation, skin fades, beard grooming, facials, massage, and spa treatments — all under one roof." />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://aishtopsalon.com/" />
+  <meta property="og:title"       content="Aishtop Salon & Spa — Premium Hair, Beauty & Spa Experience" />
+  <meta property="og:description" content="Lagos's premier unisex salon and spa." />
+  <meta property="og:image"       content="assets/images/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Aishtop Salon & Spa" />
+  <meta name="twitter:description" content="Premium Hair, Beauty & Spa Experience in Lagos." />
+  <meta name="twitter:image"       content="assets/images/og-image.jpg" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://aishtopsalon.com/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css" />
+
+  <!-- Schema.org Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Aishtop Salon & Spa",
+    "description": "Premium Hair, Beauty & Spa Experience — expert barbering, hairstyling, braiding, wig installation, treatments, and grooming.",
+    "url": "https://aishtopsalon.com",
+    "telephone": "+234-800-000-0000",
+    "email": "hello@aishtopsalon.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15 Adeniran Ogunsanya Street",
+      "addressLocality": "Surulere",
+      "addressRegion": "Lagos",
+      "addressCountry": "NG"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday",   "opens": "10:00", "closes": "16:00" }
+    ],
+    "priceRange": "$$",
+    "sameAs": [
+      "https://www.instagram.com/aishtopsalon",
+      "https://www.facebook.com/aishtopsalon",
+      "https://www.tiktok.com/@aishtopsalon"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+<!-- ============================================================
+     SCROLL PROGRESS BAR
+     ============================================================ -->
+<div id="scroll-progress" role="progressbar" aria-hidden="true"></div>
+
+<!-- ============================================================
+     LOADING SCREEN
+     ============================================================ -->
+<div id="loading-screen" aria-hidden="true" role="status">
+  <div class="loader-logo">Aishtop <span>Salon</span></div>
+  <div class="loader-bar">
+    <div class="loader-bar-fill"></div>
+  </div>
+  <p class="loader-text">Preparing your experience</p>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header id="navbar" role="banner">
+  <a href="index.html" class="nav-logo" aria-label="Aishtop Salon & Spa Home">
+    <span class="nav-logo-name">Aish<span>top</span></span>
+    <span class="nav-logo-tagline">Salon &amp; Spa</span>
+  </a>
+
+  <nav class="nav-links" aria-label="Primary navigation">
+    <a href="#hero"         class="active"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+    <a href="pages/about.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> About</a>
+    <a href="#services">    <i class="fa-solid fa-scissors"  aria-hidden="true"></i> Services</a>
+    <a href="#gallery">     <i class="fa-solid fa-images"    aria-hidden="true"></i> Gallery</a>
+    <a href="#pricing">     <i class="fa-solid fa-tags"      aria-hidden="true"></i> Pricing</a>
+    <a href="#team">        <i class="fa-solid fa-users"     aria-hidden="true"></i> Team</a>
+    <a href="pages/blog.html"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Blog</a>
+    <a href="pages/contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Contact</a>
+  </nav>
+
+  <div class="nav-cta">
+    <a href="tel:+2348000000000" class="btn btn--icon btn--outline" title="Call us" aria-label="Call us">
+      <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    </a>
+    <button class="btn btn--gold btn--sm" data-open-booking aria-label="Book an appointment">
+      <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+      Book Now
+    </button>
+  </div>
+
+  <!-- Hamburger -->
+  <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="nav-mobile-overlay" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+  <a href="#hero"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+  <a href="pages/about.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> About</a>
+  <a href="#services"><i class="fa-solid fa-scissors" aria-hidden="true"></i> Services</a>
+  <a href="#gallery"><i class="fa-solid fa-images" aria-hidden="true"></i> Gallery</a>
+  <a href="#pricing"><i class="fa-solid fa-tags" aria-hidden="true"></i> Pricing</a>
+  <a href="#team"><i class="fa-solid fa-users" aria-hidden="true"></i> Team</a>
+  <a href="pages/blog.html"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Blog</a>
+  <a href="pages/contact.html"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Contact</a>
+  <button class="btn btn--gold" data-open-booking style="margin-top:1rem;">
+    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+    Book Appointment
+  </button>
+  <div class="nav-mobile-footer">
+    <a href="https://instagram.com/aishtopsalon" target="_blank" rel="noopener" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="https://facebook.com/aishtopsalon" target="_blank" rel="noopener" aria-label="Facebook">
+      <i class="fa-brands fa-facebook-f"></i>
+    </a>
+    <a href="https://tiktok.com/@aishtopsalon" target="_blank" rel="noopener" aria-label="TikTok">
+      <i class="fa-brands fa-tiktok"></i>
+    </a>
+    <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+</div>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<main>
+<section id="hero" aria-label="Hero">
+
+  <!-- Left side: Male -->
+  <div class="hero-side hero-side--male">
+    <img
+      src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900&auto=format&fit=crop&q=80"
+      alt="Professional male haircut at Aishtop Salon"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <span class="hero-side-label">
+      <i class="fa-solid fa-person" aria-hidden="true"></i>
+      Expert Barbering & Grooming
+    </span>
+  </div>
+
+  <!-- Right side: Female -->
+  <div class="hero-side hero-side--female">
+    <img
+      src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&auto=format&fit=crop&q=80"
+      alt="Luxury female hairstyling at Aishtop Salon"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <span class="hero-side-label">
+      <i class="fa-solid fa-person-dress" aria-hidden="true"></i>
+      Braiding, Styling & Spa
+    </span>
+  </div>
+
+  <!-- Spine divider -->
+  <div class="hero-spine" aria-hidden="true"></div>
+
+  <!-- Central Content -->
+  <div class="hero-center">
+    <div class="hero-eyebrow" aria-label="Brand tagline">
+      <i class="fa-solid fa-crown" aria-hidden="true"></i>
+      <div class="hero-divider" aria-hidden="true"></div>
+      Lagos's Premier Salon &amp; Spa
+      <div class="hero-divider" aria-hidden="true"></div>
+      <i class="fa-solid fa-gem" aria-hidden="true"></i>
+    </div>
+
+    <h1 class="hero-title">
+      Premium Hair &amp; Grooming<br />
+      <em>for Everyone</em>
+    </h1>
+
+    <p class="hero-subtitle">
+      Expert barbering, hairstyling, braiding, wig installation, treatments, and grooming — all under one roof.
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn btn--gold" data-open-booking>
+        <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+        Book Appointment
+      </button>
+      <a href="#services" class="btn btn--outline">
+        <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+        Explore Services
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero-scroll-mouse">
+      <span class="hero-scroll-dot"></span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     STATS / COUNTERS
+     ============================================================ -->
+<section id="stats" aria-label="Our achievements">
+  <div class="container">
+    <div class="stats-grid">
+
+      <!-- PHP: foreach($stats as $stat): -->
+      <div class="stat-item" data-reveal="up" data-reveal-delay="1">
+        <div class="stat-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></div>
+        <div class="stat-value">
+          <span class="counter" data-count="12" data-suffix="">12</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <p class="stat-label">Years of Experience</p>
+      </div>
+
+      <div class="stat-item" data-reveal="up" data-reveal-delay="2">
+        <div class="stat-icon" aria-hidden="true"><i class="fa-solid fa-users"></i></div>
+        <div class="stat-value">
+          <span class="counter" data-count="8500" data-suffix="">8500</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <p class="stat-label">Happy Clients</p>
+      </div>
+
+      <div class="stat-item" data-reveal="up" data-reveal-delay="3">
+        <div class="stat-icon" aria-hidden="true"><i class="fa-solid fa-scissors"></i></div>
+        <div class="stat-value">
+          <span class="counter" data-count="18" data-suffix="">18</span>
+          <span class="stat-suffix"></span>
+        </div>
+        <p class="stat-label">Professional Stylists</p>
+      </div>
+
+      <div class="stat-item" data-reveal="up" data-reveal-delay="4">
+        <div class="stat-icon" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="stat-value">
+          <span class="counter" data-count="42000" data-suffix="">42000</span>
+          <span class="stat-suffix">+</span>
+        </div>
+        <p class="stat-label">Services Completed</p>
+      </div>
+      <!-- PHP: endforeach; -->
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES SECTION
+     ============================================================ -->
+<section id="services" class="section" aria-label="Our services">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-scissors" aria-hidden="true"></i> What We Offer</p>
+      <h2>Luxury Services Tailored to You</h2>
+      <p>From precision cuts to rejuvenating spa treatments, every service is delivered by certified professionals in a premium environment.</p>
+    </header>
+
+    <!-- Category Tabs -->
+    <div class="services-tabs" role="tablist" aria-label="Service categories">
+      <button class="services-tab active" data-cat="all" role="tab" aria-selected="true">
+        <i class="fa-solid fa-star" aria-hidden="true"></i> All Services
+      </button>
+      <button class="services-tab" data-cat="women" role="tab" aria-selected="false">
+        <i class="fa-solid fa-person-dress" aria-hidden="true"></i> Women
+      </button>
+      <button class="services-tab" data-cat="men" role="tab" aria-selected="false">
+        <i class="fa-solid fa-person" aria-hidden="true"></i> Men
+      </button>
+      <button class="services-tab" data-cat="spa" role="tab" aria-selected="false">
+        <i class="fa-solid fa-spa" aria-hidden="true"></i> Spa
+      </button>
+      <button class="services-tab" data-cat="general" role="tab" aria-selected="false">
+        <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> General
+      </button>
+    </div>
+
+    <!-- Services Grid -->
+    <!-- PHP: foreach($services as $service): -->
+    <div class="services-grid" id="services-grid">
+
+      <!-- Women's Services -->
+      <article class="service-card" data-cat="women" data-service-id="1" data-reveal="up" data-reveal-delay="1">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-braid"></i></div>
+        <h3>Braiding</h3>
+        <p>Box braids, cornrows, knotless braids, and more — crafted with care using premium hair extensions.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦8,000</p>
+      </article>
+
+      <article class="service-card" data-cat="women" data-service-id="2" data-reveal="up" data-reveal-delay="2">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-hat-cowboy-side"></i></div>
+        <h3>Wig Installation</h3>
+        <p>Lace front, full lace, and closure wig installations with a natural hairline finish that lasts.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦12,000</p>
+      </article>
+
+      <article class="service-card" data-cat="women" data-service-id="3" data-reveal="up" data-reveal-delay="3">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-palette"></i></div>
+        <h3>Hair Coloring</h3>
+        <p>Balayage, highlights, ombre, and full color transformations using professional salon-grade dyes.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦15,000</p>
+      </article>
+
+      <article class="service-card" data-cat="women" data-service-id="4" data-reveal="up" data-reveal-delay="4">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-droplet"></i></div>
+        <h3>Hair Treatment</h3>
+        <p>Deep conditioning, keratin, steam treatments, and scalp therapy to restore shine and strength.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦6,000</p>
+      </article>
+
+      <article class="service-card" data-cat="women" data-service-id="5" data-reveal="up" data-reveal-delay="1">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-gem"></i></div>
+        <h3>Bridal Styling</h3>
+        <p>Complete bridal hair and beauty packages — from trial to wedding day styling for the perfect look.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦45,000</p>
+      </article>
+
+      <!-- Men's Services -->
+      <article class="service-card" data-cat="men" data-service-id="6" data-reveal="up" data-reveal-delay="2">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-scissors"></i></div>
+        <h3>Haircuts</h3>
+        <p>Precision cuts tailored to your face shape, lifestyle, and personal style by expert barbers.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦2,500</p>
+      </article>
+
+      <article class="service-card" data-cat="men" data-service-id="7" data-reveal="up" data-reveal-delay="3">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-fire"></i></div>
+        <h3>Skin Fade</h3>
+        <p>Low, mid, and high skin fades executed with surgical precision for that crisp, clean finish.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦3,500</p>
+      </article>
+
+      <article class="service-card" data-cat="men" data-service-id="8" data-reveal="up" data-reveal-delay="4">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></div>
+        <h3>Beard Grooming</h3>
+        <p>Hot towel shaves, beard shaping, lining, and conditioning to keep your facial hair impeccable.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦2,000</p>
+      </article>
+
+      <article class="service-card" data-cat="men" data-service-id="9" data-reveal="up" data-reveal-delay="1">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+        <h3>Hair Dye</h3>
+        <p>From subtle tints to bold color statements — professional hair coloring for men done right.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦5,000</p>
+      </article>
+
+      <!-- Spa Services -->
+      <article class="service-card" data-cat="spa" data-service-id="10" data-reveal="up" data-reveal-delay="2">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-face-smile-beam"></i></div>
+        <h3>Facials</h3>
+        <p>Deep-cleansing, brightening, and anti-aging facials using luxury skincare formulations.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦10,000</p>
+      </article>
+
+      <article class="service-card" data-cat="spa" data-service-id="11" data-reveal="up" data-reveal-delay="3">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-spa"></i></div>
+        <h3>Massage</h3>
+        <p>Swedish, deep-tissue, and hot stone massages to relieve stress and restore body balance.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦12,000</p>
+      </article>
+
+      <article class="service-card" data-cat="spa" data-service-id="12" data-reveal="up" data-reveal-delay="4">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-hot-tub-person"></i></div>
+        <h3>Steam Therapy</h3>
+        <p>Full body steam sessions that open pores, detoxify skin, and promote deep relaxation.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦8,000</p>
+      </article>
+
+      <!-- General Services -->
+      <article class="service-card" data-cat="general" data-service-id="13" data-reveal="up" data-reveal-delay="1">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-child-reaching"></i></div>
+        <h3>Kids Haircuts</h3>
+        <p>Gentle, patient styling sessions for children — making every kid feel like a star.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> From ₦1,500</p>
+      </article>
+
+      <article class="service-card" data-cat="general" data-service-id="14" data-reveal="up" data-reveal-delay="2">
+        <div class="service-card-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></div>
+        <h3>Hair Consultation</h3>
+        <p>One-on-one sessions to assess your hair health and map out a personalised care plan.</p>
+        <p class="service-card-price"><i class="fa-solid fa-tag" aria-hidden="true"></i> ₦2,000</p>
+      </article>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+  </div>
+</section>
+
+<!-- ============================================================
+     GALLERY SECTION
+     ============================================================ -->
+<section id="gallery" class="section" aria-label="Photo gallery">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center" style="color:rgba(200,169,81,0.9)"><i class="fa-solid fa-images" aria-hidden="true"></i> Our Work</p>
+      <h2 style="color:#fff">Artistry in Every Detail</h2>
+      <p style="color:rgba(255,255,255,0.55)">Every client leaves looking — and feeling — extraordinary. Browse our gallery of transformations.</p>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters" role="group" aria-label="Gallery filters">
+      <button class="gallery-filter active" data-cat="all">All Work</button>
+      <button class="gallery-filter" data-cat="men">Men</button>
+      <button class="gallery-filter" data-cat="women">Women</button>
+      <button class="gallery-filter" data-cat="spa">Spa</button>
+      <button class="gallery-filter" data-cat="braids">Braids</button>
+      <button class="gallery-filter" data-cat="haircuts">Haircuts</button>
+      <button class="gallery-filter" data-cat="treatments">Treatments</button>
+    </div>
+
+    <!-- Masonry Gallery -->
+    <!-- PHP: foreach($gallery_items as $item): -->
+    <div class="gallery-masonry" id="gallery-grid" role="list">
+
+      <div class="gallery-item" data-cat="men" data-gallery-id="1" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+          alt="Men's precision haircut"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Men's Cut</span>
+          <h4>Precision Fade</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="women" data-gallery-id="2" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='600'%3E%3Crect fill='%23333'/%3E%3C/svg%3E"
+          alt="Women's luxury styling"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Women's Style</span>
+          <h4>Luxury Blowout</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="braids" data-gallery-id="3" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='520'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+          alt="Knotless box braids"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Braids</span>
+          <h4>Knotless Box Braids</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="spa" data-gallery-id="4" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='460'%3E%3Crect fill='%23444'/%3E%3C/svg%3E"
+          alt="Spa treatment"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Spa</span>
+          <h4>Relaxation Treatment</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="haircuts" data-gallery-id="5" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='550'%3E%3Crect fill='%23333'/%3E%3C/svg%3E"
+          alt="Barber haircut"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Barbering</span>
+          <h4>Classic Taper Cut</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="women" data-gallery-id="6" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='500'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+          alt="Hair coloring"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Color</span>
+          <h4>Balayage Highlights</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="treatments" data-gallery-id="7" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='480'%3E%3Crect fill='%23444'/%3E%3C/svg%3E"
+          alt="Hair treatment"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Treatment</span>
+          <h4>Deep Conditioning</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="men" data-gallery-id="8" role="listitem">
+        <img
+          data-src="https://images.unsplash.com/photo-1534297635766-a262cdcb8ee4?w=600&auto=format&fit=crop&q=75"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='530'%3E%3Crect fill='%23333'/%3E%3C/svg%3E"
+          alt="Beard grooming"
+          loading="lazy"
+        />
+        <div class="gallery-item-overlay">
+          <span>Grooming</span>
+          <h4>Beard Shaping</h4>
+        </div>
+        <div class="gallery-item-zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+      </div>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" />
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+</div>
+
+<!-- ============================================================
+     WHY CHOOSE US
+     ============================================================ -->
+<section id="why-us" class="section" aria-label="Why choose Aishtop">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Our Promise</p>
+      <h2>The Aishtop Difference</h2>
+      <p>We don't just style hair — we craft experiences. Here's why thousands of clients trust us for their beauty and grooming needs.</p>
+    </header>
+
+    <!-- PHP: foreach($features as $feature): -->
+    <div class="why-us-grid">
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="1">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-certificate"></i></div>
+        <h3>Certified Professionals</h3>
+        <p>Every stylist and therapist on our team is internationally trained and continuously certified in the latest techniques.</p>
+      </div>
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="2">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-gem"></i></div>
+        <h3>Luxury Products Only</h3>
+        <p>We exclusively use premium salon-grade products — from Olaplex to Wella Professionals — because your hair deserves the best.</p>
+      </div>
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="3">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-tags"></i></div>
+        <h3>Transparent Pricing</h3>
+        <p>No hidden fees. No surprises. What you see is what you pay — luxury quality at honest, competitive rates.</p>
+      </div>
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="4">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-leaf"></i></div>
+        <h3>Hygienic Environment</h3>
+        <p>Hospital-grade sanitation standards. All tools are sterilised between clients and our salon is deep-cleaned daily.</p>
+      </div>
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="5">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+        <h3>Respect for Your Time</h3>
+        <p>Our online booking system minimises waiting. Arrive, relax, and leave on time — every appointment is honoured promptly.</p>
+      </div>
+
+      <div class="feature-card" data-reveal="up" data-reveal-delay="6">
+        <div class="feature-card-icon" aria-hidden="true"><i class="fa-solid fa-heart"></i></div>
+        <h3>Client Satisfaction First</h3>
+        <p>We're not done until you love your look. Your satisfaction is our reputation, and we stand behind every service we deliver.</p>
+      </div>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TEAM SECTION
+     ============================================================ -->
+<section id="team" class="section" aria-label="Meet our team">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-users" aria-hidden="true"></i> The Experts</p>
+      <h2>Meet Our Master Stylists</h2>
+      <p>Talented, passionate, and dedicated — each member of our team brings a unique flair that elevates the Aishtop experience.</p>
+    </header>
+
+    <!-- PHP: foreach($team_members as $member): -->
+    <div class="team-grid">
+
+      <article class="team-card" data-team-id="1" data-reveal="up" data-reveal-delay="1">
+        <div class="team-card-photo">
+          <img
+            data-src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=500&auto=format&fit=crop&q=80"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+            alt="Aisha Adeyemi — Lead Hair Stylist"
+            loading="lazy"
+          />
+          <div class="team-card-photo-overlay">
+            <a href="https://instagram.com" class="team-social-btn" aria-label="Aisha on Instagram" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/2348000000001" class="team-social-btn" aria-label="WhatsApp Aisha" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="team-card-info">
+          <h3>Aisha Adeyemi</h3>
+          <span class="team-role">Lead Hair Stylist</span>
+          <button class="btn btn--outline-dark btn--sm" data-open-booking>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book with Aisha
+          </button>
+        </div>
+      </article>
+
+      <article class="team-card" data-team-id="2" data-reveal="up" data-reveal-delay="2">
+        <div class="team-card-photo">
+          <img
+            data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&auto=format&fit=crop&q=80"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect fill='%23333'/%3E%3C/svg%3E"
+            alt="Emeka Okafor — Master Barber"
+            loading="lazy"
+          />
+          <div class="team-card-photo-overlay">
+            <a href="https://instagram.com" class="team-social-btn" aria-label="Emeka on Instagram" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/2348000000002" class="team-social-btn" aria-label="WhatsApp Emeka" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="team-card-info">
+          <h3>Emeka Okafor</h3>
+          <span class="team-role">Master Barber</span>
+          <button class="btn btn--outline-dark btn--sm" data-open-booking>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book with Emeka
+          </button>
+        </div>
+      </article>
+
+      <article class="team-card" data-team-id="3" data-reveal="up" data-reveal-delay="3">
+        <div class="team-card-photo">
+          <img
+            data-src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&auto=format&fit=crop&q=80"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+            alt="Fatima Bello — Spa Therapist"
+            loading="lazy"
+          />
+          <div class="team-card-photo-overlay">
+            <a href="https://instagram.com" class="team-social-btn" aria-label="Fatima on Instagram" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/2348000000003" class="team-social-btn" aria-label="WhatsApp Fatima" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="team-card-info">
+          <h3>Fatima Bello</h3>
+          <span class="team-role">Senior Spa Therapist</span>
+          <button class="btn btn--outline-dark btn--sm" data-open-booking>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book with Fatima
+          </button>
+        </div>
+      </article>
+
+      <article class="team-card" data-team-id="4" data-reveal="up" data-reveal-delay="4">
+        <div class="team-card-photo">
+          <img
+            data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=500&auto=format&fit=crop&q=80"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='533'%3E%3Crect fill='%23444'/%3E%3C/svg%3E"
+            alt="Kemi Oduola — Braiding Specialist"
+            loading="lazy"
+          />
+          <div class="team-card-photo-overlay">
+            <a href="https://instagram.com" class="team-social-btn" aria-label="Kemi on Instagram" target="_blank" rel="noopener">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="https://wa.me/2348000000004" class="team-social-btn" aria-label="WhatsApp Kemi" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+        <div class="team-card-info">
+          <h3>Kemi Oduola</h3>
+          <span class="team-role">Braiding Specialist</span>
+          <button class="btn btn--outline-dark btn--sm" data-open-booking>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book with Kemi
+          </button>
+        </div>
+      </article>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+    <div style="text-align:center;margin-top:var(--space-2xl)" data-reveal="up">
+      <a href="pages/team.html" class="btn btn--outline-dark">
+        <i class="fa-solid fa-users" aria-hidden="true"></i>
+        View Full Team
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PRICING SECTION
+     ============================================================ -->
+<section id="pricing" class="section section--dark" aria-label="Pricing plans">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center" style="color:rgba(200,169,81,0.9)"><i class="fa-solid fa-tags" aria-hidden="true"></i> Pricing</p>
+      <h2>Investment in Your Best Self</h2>
+      <p style="color:rgba(255,255,255,0.55)">Transparent, competitive pricing with no hidden costs. Choose the package that works best for you.</p>
+    </header>
+
+    <!-- PHP: foreach($pricing_plans as $plan): -->
+    <div class="pricing-grid">
+
+      <!-- Basic Plan -->
+      <div class="pricing-card" data-pricing-id="1" data-reveal="up" data-reveal-delay="1">
+        <div class="pricing-badge">
+          <i class="fa-solid fa-scissors" aria-hidden="true"></i> Basic
+        </div>
+        <h3 class="pricing-card-name">The Essential</h3>
+        <p class="pricing-card-tagline">Perfect for regular grooming visits</p>
+        <div class="pricing-price">
+          <span class="pricing-currency">₦</span>
+          <span class="pricing-amount">3,500</span>
+          <span class="pricing-period">/ session</span>
+        </div>
+        <div class="pricing-divider" aria-hidden="true"></div>
+        <ul class="pricing-features" aria-label="Included features">
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Haircut (cut & style)</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Basic beard trim</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Hair wash</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Hot towel finish</li>
+          <li class="pricing-feature-item" style="opacity:0.4"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Deep conditioning</li>
+          <li class="pricing-feature-item" style="opacity:0.4"><i class="fa-solid fa-xmark" aria-hidden="true"></i> Scalp treatment</li>
+        </ul>
+        <button class="btn btn--outline" data-open-booking>
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now
+        </button>
+      </div>
+
+      <!-- Premium Plan (Featured) -->
+      <div class="pricing-card featured" data-pricing-id="2" data-reveal="scale" data-reveal-delay="2">
+        <div class="pricing-badge">
+          <i class="fa-solid fa-crown" aria-hidden="true"></i> Most Popular
+        </div>
+        <h3 class="pricing-card-name">The Premium</h3>
+        <p class="pricing-card-tagline">The complete luxury grooming experience</p>
+        <div class="pricing-price">
+          <span class="pricing-currency">₦</span>
+          <span class="pricing-amount">12,000</span>
+          <span class="pricing-period">/ session</span>
+        </div>
+        <div class="pricing-divider" aria-hidden="true"></div>
+        <ul class="pricing-features" aria-label="Included features">
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Premium haircut & style</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Beard grooming & line-up</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Deep conditioning treatment</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Scalp massage (20 min)</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Hot towel & facial cleanse</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Complimentary refreshments</li>
+        </ul>
+        <button class="btn btn--outline" data-open-booking>
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now
+        </button>
+      </div>
+
+      <!-- VIP Plan -->
+      <div class="pricing-card" data-pricing-id="3" data-reveal="up" data-reveal-delay="3">
+        <div class="pricing-badge">
+          <i class="fa-solid fa-gem" aria-hidden="true"></i> VIP
+        </div>
+        <h3 class="pricing-card-name">The VIP Suite</h3>
+        <p class="pricing-card-tagline">Total transformation, start to finish</p>
+        <div class="pricing-price">
+          <span class="pricing-currency">₦</span>
+          <span class="pricing-amount">35,000</span>
+          <span class="pricing-period">/ session</span>
+        </div>
+        <div class="pricing-divider" aria-hidden="true"></div>
+        <ul class="pricing-features" aria-label="Included features">
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Everything in Premium</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Full spa treatment (60 min)</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Hair color or treatment</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Facial & skincare session</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Private VIP room</li>
+          <li class="pricing-feature-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Priority booking always</li>
+        </ul>
+        <button class="btn btn--outline" data-open-booking>
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Book Now
+        </button>
+      </div>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+    <!-- Special Packages CTA -->
+    <div style="text-align:center;margin-top:var(--space-2xl)" data-reveal="up">
+      <p style="color:rgba(255,255,255,0.5);font-size:var(--text-sm);margin-bottom:var(--space-md)">
+        <i class="fa-solid fa-ring" aria-hidden="true" style="color:var(--color-gold)"></i>
+        Looking for <strong style="color:var(--color-gold)">Bridal</strong> or <strong style="color:var(--color-gold)">Group Packages?</strong>
+      </p>
+      <a href="pages/pricing.html" class="btn btn--outline">
+        <i class="fa-solid fa-tags" aria-hidden="true"></i>
+        View All Packages
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS SECTION
+     ============================================================ -->
+<section id="testimonials" class="section" aria-label="Client testimonials">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-star" aria-hidden="true"></i> Client Love</p>
+      <h2>What Our Clients Say</h2>
+      <p>Thousands of happy clients — and counting. Read their stories in their own words.</p>
+    </header>
+
+    <div class="testimonials-slider-wrap" data-reveal="up">
+      <!-- PHP: foreach($testimonials as $testimonial): -->
+      <div class="testimonials-slider" id="testimonials-slider" role="list">
+
+        <div class="testimonial-card" data-testimonial-id="1" role="listitem">
+          <div class="testimonial-quote-icon" aria-hidden="true">"</div>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <p class="testimonial-text">I've been to salons across Lagos, Abuja, and London — Aishtop is a different class entirely. The ambience, the professionalism, and the results are consistently exceptional. Aisha gave me the best blowout of my life.</p>
+          <div class="testimonial-author">
+            <img
+              src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&auto=format&fit=crop&q=80"
+              alt="Chioma Eze"
+              class="testimonial-author-photo"
+              loading="lazy"
+            />
+            <div class="testimonial-author-info">
+              <h4>Chioma Eze</h4>
+              <span>Loyal Client since 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-testimonial-id="2" role="listitem">
+          <div class="testimonial-quote-icon" aria-hidden="true">"</div>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <p class="testimonial-text">Emeka is hands-down the best barber I've ever sat in front of. My skin fade is always crisp, the lining is precise, and the beard trim is perfect every single time. This place is worth every naira.</p>
+          <div class="testimonial-author">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80"
+              alt="Tunde Bakare"
+              class="testimonial-author-photo"
+              loading="lazy"
+            />
+            <div class="testimonial-author-info">
+              <h4>Tunde Bakare</h4>
+              <span>Weekly Regular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-testimonial-id="3" role="listitem">
+          <div class="testimonial-quote-icon" aria-hidden="true">"</div>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <p class="testimonial-text">The knotless braids Kemi installed for me lasted 8 weeks and still looked fresh at the end. The booking process was seamless, the shop was spotless, and I felt like a queen the whole time. Absolutely coming back.</p>
+          <div class="testimonial-author">
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&auto=format&fit=crop&q=80"
+              alt="Ngozi Adegoke"
+              class="testimonial-author-photo"
+              loading="lazy"
+            />
+            <div class="testimonial-author-info">
+              <h4>Ngozi Adegoke</h4>
+              <span>Referred by a friend</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-testimonial-id="4" role="listitem">
+          <div class="testimonial-quote-icon" aria-hidden="true">"</div>
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <p class="testimonial-text">Fatima's spa treatment was exactly what I needed after a brutal work week. The massage was professional, the facial left my skin glowing, and the steam room was heavenly. Aishtop is my new self-care ritual.</p>
+          <div class="testimonial-author">
+            <img
+              src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=100&auto=format&fit=crop&q=80"
+              alt="Amara Nwosu"
+              class="testimonial-author-photo"
+              loading="lazy"
+            />
+            <div class="testimonial-author-info">
+              <h4>Amara Nwosu</h4>
+              <span>VIP Client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-testimonial-id="5" role="listitem">
+          <div class="testimonial-quote-icon" aria-hidden="true">"</div>
+          <div class="testimonial-stars" aria-label="4 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-regular fa-star" aria-hidden="true"></i>
+          </div>
+          <p class="testimonial-text">Brought my 6-year-old son here for his first "big boy" haircut. The team was patient, fun, and put him completely at ease. The cut was immaculate. We're regulars now — the whole family comes here.</p>
+          <div class="testimonial-author">
+            <img
+              src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?w=100&auto=format&fit=crop&q=80"
+              alt="Segun Okonkwo"
+              class="testimonial-author-photo"
+              loading="lazy"
+            />
+            <div class="testimonial-author-info">
+              <h4>Segun Okonkwo</h4>
+              <span>Family Regular</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- PHP: endforeach; -->
+
+      <!-- Slider Controls -->
+      <div class="testimonials-controls" aria-label="Testimonials navigation">
+        <button class="testimonials-nav prev" aria-label="Previous testimonial">
+          <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+        <div class="testimonials-dots" role="group" aria-label="Testimonial slides"></div>
+        <button class="testimonials-nav next" aria-label="Next testimonial">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     BOOKING CTA SECTION
+     ============================================================ -->
+<section id="booking-cta" aria-label="Book appointment">
+  <div class="container">
+    <div class="booking-cta-inner" data-reveal="scale">
+      <p class="eyebrow center" style="color:rgba(200,169,81,0.85)">
+        <i class="fa-solid fa-sparkles" aria-hidden="true"></i> Ready for a Transformation?
+      </p>
+      <h2>Your Best Look Is One Booking Away</h2>
+      <p>Join thousands of clients who trust Aishtop for their most important occasions — and everyday confidence.</p>
+      <div class="booking-cta-actions">
+        <a href="https://wa.me/2348000000000?text=Hi%2C%20I'd%20like%20to%20book%20an%20appointment%20at%20Aishtop%20Salon" class="btn btn--whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          Book via WhatsApp
+        </a>
+        <button class="btn btn--gold" data-open-booking>
+          <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+          Book Online Now
+        </button>
+        <a href="tel:+2348000000000" class="btn btn--phone">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          Call Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ SECTION
+     ============================================================ -->
+<section id="faq" class="section" aria-label="Frequently asked questions">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> FAQ</p>
+      <h2>Your Questions, Answered</h2>
+      <p>Can't find what you're looking for? <a href="pages/contact.html" style="color:var(--color-gold)">Contact us</a> and we'll respond within the hour.</p>
+    </header>
+
+    <!-- PHP: foreach($faqs as $faq): -->
+    <div class="faq-grid">
+
+      <div class="faq-item open" data-faq-id="1">
+        <button class="faq-question" aria-expanded="true">
+          Do I need to book in advance, or do you accept walk-ins?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="false">
+          <div class="faq-answer-inner">
+            We recommend booking in advance to guarantee your preferred stylist and time slot. However, we do accept walk-in clients based on availability — especially during weekday mornings. Booking online takes less than two minutes.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq-id="2">
+        <button class="faq-question" aria-expanded="false">
+          What hair products do you use?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="true">
+          <div class="faq-answer-inner">
+            We exclusively use professional, salon-grade products including Olaplex, Wella Professionals, Schwarzkopf, and Kerastase. For colouring, we use only ammonia-free or low-ammonia formulations to protect hair integrity.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq-id="3">
+        <button class="faq-question" aria-expanded="false">
+          How long do braiding services typically take?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="true">
+          <div class="faq-answer-inner">
+            Braiding times depend on the style and length. Box braids typically take 4–6 hours, cornrows 1–2 hours, and knotless braids 5–8 hours. We'll confirm the expected duration when you book and provide refreshments during your session.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq-id="4">
+        <button class="faq-question" aria-expanded="false">
+          Do you offer bridal packages?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="true">
+          <div class="faq-answer-inner">
+            Absolutely. Our bridal packages cover the full experience — from a pre-wedding consultation and trial session to same-day styling, makeup, and spa treatment for the bride and bridal party. Contact us at least 4 weeks in advance to secure your date.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq-id="5">
+        <button class="faq-question" aria-expanded="false">
+          What is your cancellation and rescheduling policy?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="true">
+          <div class="faq-answer-inner">
+            We ask for at least 24 hours notice for cancellations or rescheduling. Late cancellations or no-shows may incur a 20% service charge. We understand emergencies happen, and we always try to accommodate where possible — just give us a call or WhatsApp.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-faq-id="6">
+        <button class="faq-question" aria-expanded="false">
+          Is there parking available at the salon?
+          <span class="faq-question-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+        </button>
+        <div class="faq-answer" aria-hidden="true">
+          <div class="faq-answer-inner">
+            Yes, we have complimentary parking spaces available for clients directly in front of the salon. We're also conveniently located near major bus stops and accessible via ride-share services.
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+    <div style="text-align:center;margin-top:var(--space-2xl)" data-reveal="up">
+      <a href="pages/faq.html" class="btn btn--outline-dark">
+        <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+        View All FAQs
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     BLOG PREVIEW SECTION
+     ============================================================ -->
+<section id="blog" class="section" aria-label="Blog">
+  <div class="container">
+
+    <header class="section-header" data-reveal="up">
+      <p class="eyebrow center"><i class="fa-solid fa-newspaper" aria-hidden="true"></i> The Beauty Edit</p>
+      <h2>Tips, Trends & Inspiration</h2>
+      <p>Stay ahead of the curve with expert beauty advice, seasonal trends, and hair care guides from our team of professionals.</p>
+    </header>
+
+    <!-- PHP: foreach($blog_posts as $post): -->
+    <div class="blog-grid">
+
+      <article class="blog-card" data-blog-id="1" data-reveal="up" data-reveal-delay="1">
+        <div class="blog-card-image">
+          <img
+            data-src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=700&auto=format&fit=crop&q=75"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='437'%3E%3Crect fill='%23333'/%3E%3C/svg%3E"
+            alt="Best protective hairstyles for 2025"
+            loading="lazy"
+          />
+          <span class="blog-card-category">Haircare</span>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> 12 Jun 2025</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min read</span>
+          </div>
+          <h3><a href="pages/blog.html">10 Protective Hairstyles That Actually Grow Your Hair</a></h3>
+          <p>From knotless braids to wigs and twists — discover which protective styles genuinely support length retention and scalp health.</p>
+          <a href="pages/blog.html" class="blog-read-more">
+            Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-blog-id="2" data-reveal="up" data-reveal-delay="2">
+        <div class="blog-card-image">
+          <img
+            data-src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700&auto=format&fit=crop&q=75"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='437'%3E%3Crect fill='%23444'/%3E%3C/svg%3E"
+            alt="Men's grooming guide 2025"
+            loading="lazy"
+          />
+          <span class="blog-card-category">Men's Grooming</span>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> 5 Jun 2025</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 4 min read</span>
+          </div>
+          <h3><a href="pages/blog.html">The Modern Man's Complete Grooming Guide for 2025</a></h3>
+          <p>Everything you need to know — from choosing the right fade to building a daily skincare and beard routine that actually works.</p>
+          <a href="pages/blog.html" class="blog-read-more">
+            Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-blog-id="3" data-reveal="up" data-reveal-delay="3">
+        <div class="blog-card-image">
+          <img
+            data-src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700&auto=format&fit=crop&q=75"
+            src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='437'%3E%3Crect fill='%23222'/%3E%3C/svg%3E"
+            alt="Spa treatments for skin"
+            loading="lazy"
+          />
+          <span class="blog-card-category">Spa & Wellness</span>
+        </div>
+        <div class="blog-card-content">
+          <div class="blog-card-meta">
+            <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> 28 May 2025</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min read</span>
+          </div>
+          <h3><a href="pages/blog.html">How Often Should You Get a Facial? A Skin Expert's Guide</a></h3>
+          <p>Monthly? Weekly? Never? Our certified aestheticians break down the ideal facial frequency for every skin type and concern.</p>
+          <a href="pages/blog.html" class="blog-read-more">
+            Read Article <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+
+    </div>
+    <!-- PHP: endforeach; -->
+
+    <div style="text-align:center;margin-top:var(--space-2xl)" data-reveal="up">
+      <a href="pages/blog.html" class="btn btn--outline-dark">
+        <i class="fa-solid fa-newspaper" aria-hidden="true"></i>
+        View All Articles
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" aria-label="Aishtop Salon & Spa Home">
+          <span class="nav-logo-name">Aish<span>top</span></span>
+          <span class="nav-logo-tagline">Salon &amp; Spa</span>
+        </a>
+        <p>Lagos's premier unisex salon and spa, where every visit is a premium experience. Expert stylists, luxury products, and a sanctuary that feels like home.</p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="https://instagram.com/aishtopsalon" class="footer-social-link" target="_blank" rel="noopener" aria-label="Aishtop on Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://facebook.com/aishtopsalon" class="footer-social-link" target="_blank" rel="noopener" aria-label="Aishtop on Facebook">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://tiktok.com/@aishtopsalon" class="footer-social-link" target="_blank" rel="noopener" aria-label="Aishtop on TikTok">
+            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+          </a>
+          <a href="https://wa.me/2348000000000" class="footer-social-link" target="_blank" rel="noopener" aria-label="Aishtop on WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links" aria-label="Quick navigation links">
+          <li><a href="index.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Home</a></li>
+          <li><a href="pages/about.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> About Us</a></li>
+          <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Services</a></li>
+          <li><a href="#gallery"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Gallery</a></li>
+          <li><a href="pages/team.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Our Team</a></li>
+          <li><a href="pages/pricing.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Pricing</a></li>
+          <li><a href="pages/blog.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Blog</a></li>
+          <li><a href="pages/contact.html"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i> Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Working Hours -->
+      <div class="footer-col">
+        <h4>Working Hours</h4>
+        <ul class="footer-hours-list" aria-label="Opening hours">
+          <li class="footer-hours-item">
+            <span>Mon – Fri</span>
+            <span>8:00am – 8:00pm</span>
+          </li>
+          <li class="footer-hours-item">
+            <span>Saturday</span>
+            <span>8:00am – 6:00pm</span>
+          </li>
+          <li class="footer-hours-item">
+            <span>Sunday</span>
+            <span>10:00am – 4:00pm</span>
+          </li>
+        </ul>
+
+        <div style="margin-top:var(--space-lg)">
+          <a href="tel:+2348000000000" style="display:flex;align-items:center;gap:0.6em;font-size:var(--text-sm);color:rgba(255,255,255,0.6);margin-bottom:0.6rem;transition:color 0.2s" onmouseover="this.style.color='var(--color-gold)'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+            <i class="fa-solid fa-phone" style="color:var(--color-gold)" aria-hidden="true"></i>
+            +234 800 000 0000
+          </a>
+          <a href="mailto:hello@aishtopsalon.com" style="display:flex;align-items:center;gap:0.6em;font-size:var(--text-sm);color:rgba(255,255,255,0.6);transition:color 0.2s" onmouseover="this.style.color='var(--color-gold)'" onmouseout="this.style.color='rgba(255,255,255,0.6)'">
+            <i class="fa-solid fa-envelope" style="color:var(--color-gold)" aria-hidden="true"></i>
+            hello@aishtopsalon.com
+          </a>
+        </div>
+      </div>
+
+      <!-- Newsletter & Map -->
+      <div class="footer-col">
+        <h4>Stay in the Loop</h4>
+        <p style="font-size:var(--text-sm);line-height:1.7;margin-bottom:var(--space-md)">
+          Get the latest beauty tips, special offers, and first access to promotions straight to your inbox.
+        </p>
+        <form id="newsletter-form" class="footer-newsletter" novalidate aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email address" aria-label="Email address" />
+          <button class="btn btn--gold" type="submit">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            Subscribe
+          </button>
+        </form>
+
+        <!-- Map placeholder -->
+        <div class="footer-map" role="button" tabindex="0" aria-label="View location on Google Maps" onclick="window.open('https://maps.google.com?q=15+Adeniran+Ogunsanya+Street+Surulere+Lagos', '_blank')">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <span>View on Google Maps</span>
+          <span style="font-size:0.65rem;color:rgba(255,255,255,0.2)">15 Adeniran Ogunsanya, Surulere, Lagos</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>
+        <i class="fa-regular fa-copyright" aria-hidden="true"></i>
+        2025 Aishtop Salon &amp; Spa. All rights reserved.
+      </p>
+      <nav class="footer-bottom-links" aria-label="Legal links">
+        <a href="pages/privacy.html">Privacy Policy</a>
+        <a href="pages/terms.html">Terms &amp; Conditions</a>
+        <a href="pages/sitemap.html">Sitemap</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ============================================================
+     FLOATING BUTTONS
+     ============================================================ -->
+<div class="floating-btns" role="complementary" aria-label="Quick contact">
+  <a
+    href="https://wa.me/2348000000000?text=Hi%2C%20I'd%20like%20to%20book%20at%20Aishtop"
+    class="floating-btn floating-btn--wa"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="floating-label">Chat on WhatsApp</span>
+  </a>
+  <button
+    class="floating-btn floating-btn--book"
+    data-open-booking
+    aria-label="Book appointment"
+  >
+    <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+    <span class="floating-label">Book Now</span>
+  </button>
+</div>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+</button>
+
+<!-- ============================================================
+     BOOKING MODAL
+     ============================================================ -->
+<div id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+  <div class="booking-modal-overlay" aria-hidden="true"></div>
+  <div class="booking-modal-panel">
+
+    <div class="booking-modal-header">
+      <h2 id="booking-modal-title">
+        <i class="fa-solid fa-calendar-check" style="color:var(--color-gold);margin-right:0.5rem" aria-hidden="true"></i>
+        Book Your Appointment
+      </h2>
+      <button class="booking-modal-close" id="booking-modal-close" aria-label="Close booking form">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="booking-modal-body">
+
+      <!-- Success State -->
+      <div class="booking-success" role="status" aria-live="polite">
+        <div class="booking-success-icon" aria-hidden="true">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h3>Booking Request Sent!</h3>
+        <p>Thank you! We've received your appointment request and will confirm via WhatsApp or email within the hour. See you soon!</p>
+        <button class="btn btn--gold" data-open-booking onclick="document.getElementById('booking-modal').classList.remove('open');document.body.classList.remove('modal-open')">
+          <i class="fa-solid fa-check" aria-hidden="true"></i>
+          Done
+        </button>
+      </div>
+
+      <!-- Booking Form -->
+      <!-- PHP: action="api/booking.php" method="POST" -->
+      <form id="booking-form" class="booking-form" novalidate aria-label="Appointment booking form">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="booking-name">
+              <i class="fa-solid fa-user" aria-hidden="true"></i>
+              Full Name <span aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="booking-name"
+              name="full_name"
+              class="form-control"
+              placeholder="e.g. Aisha Okonkwo"
+              required
+              autocomplete="name"
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-phone">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              Phone Number <span aria-hidden="true">*</span>
+            </label>
+            <input
+              type="tel"
+              id="booking-phone"
+              name="phone"
+              class="form-control"
+              placeholder="+234 800 000 0000"
+              required
+              autocomplete="tel"
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-email">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              Email Address
+            </label>
+            <input
+              type="email"
+              id="booking-email"
+              name="email"
+              class="form-control"
+              placeholder="your@email.com"
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-service">
+              <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+              Service <span aria-hidden="true">*</span>
+            </label>
+            <select id="booking-service" name="service" class="form-control" required aria-required="true">
+              <option value="" disabled selected>Select a service</option>
+              <optgroup label="Women's Services">
+                <option value="braiding">Braiding</option>
+                <option value="wig-installation">Wig Installation</option>
+                <option value="hair-coloring">Hair Coloring</option>
+                <option value="hair-treatment">Hair Treatment</option>
+                <option value="bridal-styling">Bridal Styling</option>
+              </optgroup>
+              <optgroup label="Men's Services">
+                <option value="haircut">Haircut</option>
+                <option value="skin-fade">Skin Fade</option>
+                <option value="beard-grooming">Beard Grooming</option>
+                <option value="hair-dye-men">Hair Dye (Men)</option>
+              </optgroup>
+              <optgroup label="Spa Services">
+                <option value="facial">Facial</option>
+                <option value="massage">Massage</option>
+                <option value="steam-therapy">Steam Therapy</option>
+                <option value="body-scrub">Body Scrub</option>
+              </optgroup>
+              <optgroup label="General">
+                <option value="kids-haircut">Kids Haircut</option>
+                <option value="consultation">Hair Consultation</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-stylist">
+              <i class="fa-solid fa-user-tie" aria-hidden="true"></i>
+              Preferred Stylist
+            </label>
+            <select id="booking-stylist" name="stylist_id" class="form-control">
+              <option value="">No preference</option>
+              <option value="1">Aisha Adeyemi — Lead Stylist</option>
+              <option value="2">Emeka Okafor — Master Barber</option>
+              <option value="3">Fatima Bello — Spa Therapist</option>
+              <option value="4">Kemi Oduola — Braiding Specialist</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-date">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              Preferred Date <span aria-hidden="true">*</span>
+            </label>
+            <input
+              type="date"
+              id="booking-date"
+              name="appointment_date"
+              class="form-control"
+              required
+              aria-required="true"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="booking-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              Preferred Time <span aria-hidden="true">*</span>
+            </label>
+            <select id="booking-time" name="appointment_time" class="form-control" required aria-required="true">
+              <option value="" disabled selected>Select a time</option>
+              <option value="08:00">8:00 AM</option>
+              <option value="09:00">9:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="16:00">4:00 PM</option>
+              <option value="17:00">5:00 PM</option>
+              <option value="18:00">6:00 PM</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="booking-notes">
+              <i class="fa-solid fa-message" aria-hidden="true"></i>
+              Additional Notes
+            </label>
+            <textarea
+              id="booking-notes"
+              name="notes"
+              class="form-control"
+              placeholder="Any special requests, style references, or information we should know..."
+              rows="3"
+            ></textarea>
+          </div>
+
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn--gold">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            Submit Booking Request
+          </button>
+          <p style="text-align:center;margin-top:0.8rem;font-size:var(--text-xs);color:var(--color-gray)">
+            <i class="fa-solid fa-lock" style="color:var(--color-gold)" aria-hidden="true"></i>
+            Your information is secure and will never be shared.
+          </p>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+</div>
+
+<!-- Toast Container -->
+<div id="toast-container" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<!-- ============================================================
+     MAIN JAVASCRIPT (deferred)
+     ============================================================ -->
+<script src="assets/js/main.js" defer></script>
+
+<!-- Set minimum booking date to today -->
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var dateInput = document.getElementById('booking-date');
+    if (dateInput) {
+      var today = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', today);
+    }
+  });
+</script>
+
+</body>
+</html>
